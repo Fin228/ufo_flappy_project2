@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UFO Flappy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <h1>UFO Flappy</h1>
+    <p class="hint">Пробел, ↑ или касание — импульс вверх</p>
+    <div class="game-wrap">
+      <canvas id="gameCanvas" width="480" height="640" aria-label="Игровое поле"></canvas>
+      <div id="startScreen" class="overlay">
+        <h2>ПОЛЁТ НАЧИНАЕТСЯ</h2>
+        <p>Пролетай между каменными блоками</p>
+        <button id="startButton">Играть</button>
+      </div>
+      <div id="gameOverScreen" class="overlay hidden">
+        <h2>СТОЛКНОВЕНИЕ!</h2>
+        <p>Очки: <b id="finalScore">0</b></p>
+        <p>Рекорд: <b id="bestScore">0</b></p>
+        <button id="restartButton">Ещё раз</button>
+      </div>
+      <div id="score" class="score hidden">0</div>
+    </div>
+    <p class="footer">Kenney assets · UFO Flappy</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
